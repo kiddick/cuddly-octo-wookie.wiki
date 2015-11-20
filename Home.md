@@ -21,3 +21,4 @@ There is a bunch of useful information.
     * [Python Fundamentals Tutorial: Code Organization](https://newcircle.com/bookshelf/python_fundamentals_tutorial/code_organization)
     * [Structuring, Testing, and Maintaining Python Programs](http://intermediate-and-advanced-software-carpentry.readthedocs.org/en/latest/structuring-python.html)
     * [PEP 0328 -- Imports: Multi-Line and Absolute/Relative](https://www.python.org/dev/peps/pep-0328/)
+    * [Docs](https://docs.python.org/2/tutorial/modules.html#intra-package-references)
