@@ -1,0 +1,16 @@
+Welcome to the cuddly-octo-wookie wiki!
+
+There is a bunch of useful information.
+
+**Some articles about importing modules.**
+
+[S/O ValueError: `Attempted relative import in non-package`](http://stackoverflow.com/questions/11536764/attempted-relative-import-in-non-package-even-with-init-py)
+
+solution:
+ ```
+python python-m tests.test_dvach
+```
+
+Further reading:
+
+[Chapter 10. Modules and Packages](http://chimera.labs.oreilly.com/books/1230000000393/ch10.html#_solution_171)
