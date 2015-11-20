@@ -35,7 +35,7 @@ There is a bunch of useful information.
 > Much more information and a better explanation in the source below.
 
 **Github**
-    1. [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+    * 1. [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
     2. [S/O - How to pull request a wiki page on GitHub?](http://stackoverflow.com/questions/10642928/how-to-pull-request-a-wiki-page-on-github)
     3. _Fork_
 * [Configuring a remote for a fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
