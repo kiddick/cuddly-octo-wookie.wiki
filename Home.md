@@ -4,12 +4,14 @@ There is a bunch of useful information.
 
 **Some articles about importing modules.**
 
-* [S/O ValueError: `Attempted relative import in non-package`](http://stackoverflow.com/questions/11536764/attempted-relative-import-in-non-package-even-with-init-py)
+* [S/O - ValueError: `Attempted relative import in non-package`](http://stackoverflow.com/questions/11536764/attempted-relative-import-in-non-package-even-with-init-py)
 
     solution:
     ```
     python -m tests.test_dvach
     ```
+
+* [S/O - Python - Doing absolute imports from a subfolder](http://stackoverflow.com/questions/463643/python-doing-absolute-imports-from-a-subfolder)
 
 * Further reading
 
