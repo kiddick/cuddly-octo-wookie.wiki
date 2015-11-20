@@ -1,0 +1,2 @@
+* [Real Python - Inner Functions - What Are They Good For? ](https://realpython.com/blog/python/inner-functions-what-are-they-good-for/)
+* [S/O  - Python nested functions variable scoping](http://stackoverflow.com/questions/5218895/python-nested-functions-variable-scoping)
