@@ -23,3 +23,13 @@ There is a bunch of useful information.
     * [PEP 0328 -- Imports: Multi-Line and Absolute/Relative](https://www.python.org/dev/peps/pep-0328/)
     * [Docs](https://docs.python.org/2/tutorial/modules.html#intra-package-references)
     * [S/O Detailed answer](http://stackoverflow.com/questions/14132789/python-relative-imports-for-the-billionth-time)
+
+**List Comprehension**
+
+* [Efficiency of list comprehensions](http://blog.cdleary.com/2010/04/efficiency-of-list-comprehensions/)
+
+> The speed of list comprehensions is notably better than for-loops when appending items to the list.
+
+> List comprehensions perform better here because you don’t need to load the append attribute off of the list and call it as a function. Instead, in a comprehension, a specialized LIST_APPEND bytecode is generated for a fast append onto the result list.
+
+> Much more information and a better explanation in the source below.
