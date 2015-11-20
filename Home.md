@@ -11,6 +11,10 @@ There is a bunch of useful information.
     python -m tests.test_dvach
     ```
 
-* Further reading:
+* Further reading
 
     [Chapter 10. Modules and Packages](http://chimera.labs.oreilly.com/books/1230000000393/ch10.html#_solution_171)
+
+* Related
+
+    [Structuring Your Project](http://docs.python-guide.org/en/latest/writing/structure/)
