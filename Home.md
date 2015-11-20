@@ -22,3 +22,4 @@ There is a bunch of useful information.
     * [Structuring, Testing, and Maintaining Python Programs](http://intermediate-and-advanced-software-carpentry.readthedocs.org/en/latest/structuring-python.html)
     * [PEP 0328 -- Imports: Multi-Line and Absolute/Relative](https://www.python.org/dev/peps/pep-0328/)
     * [Docs](https://docs.python.org/2/tutorial/modules.html#intra-package-references)
+    * [S/O Detailed answer](http://stackoverflow.com/questions/14132789/python-relative-imports-for-the-billionth-time)
