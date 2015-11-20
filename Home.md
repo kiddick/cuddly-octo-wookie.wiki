@@ -8,7 +8,7 @@ There is a bunch of useful information.
 
 solution:
  ```
-python python-m tests.test_dvach
+python -m tests.test_dvach
 ```
 
 Further reading:
