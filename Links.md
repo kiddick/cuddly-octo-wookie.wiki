@@ -2,4 +2,4 @@
 * [python-telegram-bot](https://github.com/leandrotoledo/python-telegram-bot)
 * [nosetests](https://nose.readthedocs.org/en/latest/)
 * [[video] How to write actually object-oriented python](https://www.youtube.com/watch?v=VUvEDg30FyY)
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=VUvEDg30FyY "How to write actually object-oriented python")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/VUvEDg30FyY/0.jpg)](https://www.youtube.com/watch?v=VUvEDg30FyY "How to write actually object-oriented python")
