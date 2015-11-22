@@ -1,4 +1,4 @@
-In case if there is no `__init__()` in child class, parent `__init__()` will be used.
+In case if there is no `__init__()` in child's class, parent's `__init__()` will be used.
 
 ```
 class A(object):
@@ -15,4 +15,7 @@ class B(A):
 
 x = B()
 x.test()
+
+>>> hello!
+>>> hi from B!
 ```
