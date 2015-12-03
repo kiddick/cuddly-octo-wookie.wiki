@@ -51,3 +51,5 @@ git checkout master
 git merge upstream/master
 ```
 
+[S/O - discard unstaged changes in Git?](http://stackoverflow.com/a/52713/3990145)
+
