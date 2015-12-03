@@ -45,6 +45,7 @@ There is a bunch of useful information.
     * [Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
 
 ```
+git remote -v
 git fetch upstream
 git checkout master
 git merge upstream/master
